@@ -45,19 +45,7 @@ I work on perception that survives contact with the real world. Robots that sear
 | [SAMOSA](https://github.com/Hussain004/SAMOSA) | Step auditor for matrix algebra, stochastics, and algebra. Checks LaTeX derivations exactly over finite fields. | [![stars](https://img.shields.io/github/stars/Hussain004/SAMOSA?style=flat-square&label=stars&color=8ab4f8)](https://github.com/Hussain004/SAMOSA) |
 | [Forma](https://github.com/Hussain004/Forma) | Browser native ONNX and TFLite model visualizer with graph editing, quantization, and benchmarks. | [![stars](https://img.shields.io/github/stars/Hussain004/Forma?style=flat-square&label=stars&color=8ab4f8)](https://github.com/Hussain004/Forma) |
 
-## How I work
-
-> **Diagnose before patching.** A flat field reconstructed as a dome was not a software bug. It was near parallel flight lines and a wide angle lens. A yawing S path halved the error before any correction code ran.
-
-> **Measure the constraint before buying a way past it.** Three robots streaming video over campus Wi-Fi hit 20.8% packet loss. Two weeks of measurement led to on demand frames, with no new hardware.
-
-> **A weak sensor still carries information the strong one lacks.** LiDAR alone was the weakest option in FARMS, yet RGB plus LiDAR beat RGB alone on every date and reached 100% on the last two.
-
 <div align="center">
-
-<img src="assets/mc-stack.svg" alt="Toolkit strip with Python, C++, TypeScript, ROS 2, Nav2, PyTorch, OpenCV, Three.js, Git, and Linux" width="100%"/>
-
-<br/>
 
 <img src="assets/mc-footer.svg" alt="Animated footer reading Hussain Habib, LUMS, perception outside the lab" width="100%"/>
 
