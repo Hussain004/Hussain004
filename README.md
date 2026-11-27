@@ -8,7 +8,6 @@
 <a href="https://www.linkedin.com/in/hussain-habib/"><img src="https://img.shields.io/badge/LinkedIn-Profile-8ab4f8?style=flat-square&logo=linkedin&logoColor=202124" alt="LinkedIn"/></a>
 <a href="https://hussain04.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Website-5f6368?style=flat-square&logo=googlechrome&logoColor=e8eaed" alt="Portfolio"/></a>
 <a href="https://hussain04.vercel.app/hussain-habib-cv.pdf"><img src="https://img.shields.io/badge/CV-PDF-8ab4f8?style=flat-square&logo=adobeacrobatreader&logoColor=202124" alt="CV"/></a>
-<a href="https://github.com/Hussain004"><img src="https://img.shields.io/badge/GitHub-Hussain004-5f6368?style=flat-square&logo=github&logoColor=e8eaed" alt="GitHub"/></a>
 
 <br/><br/>
 
@@ -45,7 +44,6 @@ I work on perception that survives contact with the real world. Robots that sear
 | [BAGEL](https://github.com/Hussain004/BAGEL) | Browser native viewer for ROS 1 and ROS 2 bags, PX4 logs, point clouds, and Gaussian splats. No install, no upload. | [![stars](https://img.shields.io/github/stars/Hussain004/BAGEL?style=flat-square&label=stars&color=8ab4f8)](https://github.com/Hussain004/BAGEL) |
 | [SAMOSA](https://github.com/Hussain004/SAMOSA) | Step auditor for matrix algebra, stochastics, and algebra. Checks LaTeX derivations exactly over finite fields. | [![stars](https://img.shields.io/github/stars/Hussain004/SAMOSA?style=flat-square&label=stars&color=8ab4f8)](https://github.com/Hussain004/SAMOSA) |
 | [Forma](https://github.com/Hussain004/Forma) | Browser native ONNX and TFLite model visualizer with graph editing, quantization, and benchmarks. | [![stars](https://img.shields.io/github/stars/Hussain004/Forma?style=flat-square&label=stars&color=8ab4f8)](https://github.com/Hussain004/Forma) |
-| [lift-and-coast](https://github.com/Hussain004/lift-and-coast) | Browser based F1 styled strategy game. | [![stars](https://img.shields.io/github/stars/Hussain004/lift-and-coast?style=flat-square&label=stars&color=8ab4f8)](https://github.com/Hussain004/lift-and-coast) |
 
 ## How I work
 
