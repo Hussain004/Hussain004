@@ -64,8 +64,6 @@ $STYLE
 <g class="mono" font-size="14">
   <rect x="48" y="262" width="150" height="32" rx="16" fill="#292a2d" stroke="#3c4043"/>
   <text x="123" y="283" text-anchor="middle" fill="#8ab4f8">CS + Robotics</text>
-  <rect x="210" y="262" width="176" height="32" rx="16" fill="#292a2d" stroke="#3c4043"/>
-  <text x="298" y="283" text-anchor="middle" fill="#8ab4f8">Grad, Fall 2027</text>
 </g>
 
 <rect x="600" y="56" width="456" height="292" rx="14" fill="#292a2d" stroke="#3c4043"/>
