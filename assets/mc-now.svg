@@ -14,53 +14,53 @@
 
 <defs>
   <pattern id="nowGrid" width="34" height="34" patternUnits="userSpaceOnUse">
-    <path d="M34 0H0V34" fill="none" stroke="#e8eaed"/>
+    <path d="M34 0H0V34" fill="none" stroke="#3c4043"/>
   </pattern>
   <clipPath id="nowClip"><rect x="0" y="0" width="1100" height="210" rx="16"/></clipPath>
 </defs>
 <g clip-path="url(#nowClip)">
-  <rect width="1100" height="210" fill="#f8f9fa"/>
+  <rect width="1100" height="210" fill="#202124"/>
   <rect width="1100" height="210" fill="url(#nowGrid)" opacity="0.8"/>
-  <text x="32" y="42" class="mono" font-size="14" letter-spacing="2" fill="#1a73e8">STATUS / LIVE</text>
-  <text x="198" y="42" class="mono" font-size="14" fill="#80868b">$ ./now --verbose</text>
-  <rect x="365" y="29" width="2" height="17" fill="#ea4335">
+  <text x="32" y="42" class="mono" font-size="14" letter-spacing="2" fill="#8ab4f8">STATUS / LIVE</text>
+  <text x="198" y="42" class="mono" font-size="14" fill="#9aa0a6">$ ./now --verbose</text>
+  <rect x="365" y="29" width="2" height="17" fill="#f28b82">
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 
   <g>
-    <rect x="0" y="0" width="150" height="210" fill="#1a73e8" opacity="0.05">
+    <rect x="0" y="0" width="150" height="210" fill="#8ab4f8" opacity="0.05">
       <animate attributeName="x" values="-180;1100" dur="11s" repeatCount="indefinite"/>
     </rect>
   </g>
 
   <g>
-    <rect x="32" y="64" width="330" height="112" rx="12" fill="#ffffff" stroke="#dadce0"/>
-    <circle cx="52" cy="88" r="3" fill="#ea4335">
+    <rect x="32" y="64" width="330" height="112" rx="12" fill="#292a2d" stroke="#3c4043"/>
+    <circle cx="52" cy="88" r="3" fill="#f28b82">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="64" y="93" class="mono" font-size="13" letter-spacing="2" fill="#1a73e8">BUILDING</text>
-    <text x="52" y="126" class="sans" font-weight="500" font-size="18" fill="#202124">Hive-Nav, three robots in the loop</text>
-    <text x="52" y="154" class="mono" font-size="14" fill="#5f6368">AgriJEPA, plant growth world models</text>
+    <text x="64" y="93" class="mono" font-size="13" letter-spacing="2" fill="#8ab4f8">BUILDING</text>
+    <text x="52" y="126" class="sans" font-weight="500" font-size="18" fill="#e8eaed">Hive-Nav, three robots in the loop</text>
+    <text x="52" y="154" class="mono" font-size="14" fill="#9aa0a6">AgriJEPA, plant growth world models</text>
   </g>
 
   <g>
-    <rect x="386" y="64" width="330" height="112" rx="12" fill="#ffffff" stroke="#dadce0"/>
-    <circle cx="406" cy="88" r="3" fill="#1a73e8">
+    <rect x="386" y="64" width="330" height="112" rx="12" fill="#292a2d" stroke="#3c4043"/>
+    <circle cx="406" cy="88" r="3" fill="#8ab4f8">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/>
     </circle>
-    <text x="418" y="93" class="mono" font-size="13" letter-spacing="2" fill="#1a73e8">LEARNING</text>
-    <text x="406" y="126" class="sans" font-weight="500" font-size="18" fill="#202124">Spatiotemporal models</text>
-    <text x="406" y="154" class="mono" font-size="14" fill="#5f6368">Graph neural networks, uncertainty</text>
+    <text x="418" y="93" class="mono" font-size="13" letter-spacing="2" fill="#8ab4f8">LEARNING</text>
+    <text x="406" y="126" class="sans" font-weight="500" font-size="18" fill="#e8eaed">Spatiotemporal models</text>
+    <text x="406" y="154" class="mono" font-size="14" fill="#9aa0a6">Graph neural networks, uncertainty</text>
   </g>
 
   <g>
-    <rect x="740" y="64" width="328" height="112" rx="12" fill="#ffffff" stroke="#dadce0"/>
-    <circle cx="760" cy="88" r="3" fill="#34a853">
+    <rect x="740" y="64" width="328" height="112" rx="12" fill="#292a2d" stroke="#3c4043"/>
+    <circle cx="760" cy="88" r="3" fill="#81c995">
       <animate attributeName="opacity" values="1;0.25;1" dur="3s" repeatCount="indefinite"/>
     </circle>
-    <text x="772" y="93" class="mono" font-size="13" letter-spacing="2" fill="#1a73e8">ASK ME ABOUT</text>
-    <text x="760" y="126" class="sans" font-weight="500" font-size="18" fill="#202124">ROS 1 and ROS 2, field robotics</text>
-    <text x="760" y="154" class="mono" font-size="14" fill="#5f6368">Cheap sensors, stubborn constraints</text>
+    <text x="772" y="93" class="mono" font-size="13" letter-spacing="2" fill="#8ab4f8">ASK ME ABOUT</text>
+    <text x="760" y="126" class="sans" font-weight="500" font-size="18" fill="#e8eaed">ROS 1 and ROS 2, field robotics</text>
+    <text x="760" y="154" class="mono" font-size="14" fill="#9aa0a6">Cheap sensors, stubborn constraints</text>
   </g>
 </g>
 </svg>

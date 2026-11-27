@@ -14,32 +14,32 @@
 
 <defs><clipPath id="stackClip"><rect x="0" y="0" width="1100" height="110" rx="14"/></clipPath></defs>
 <g clip-path="url(#stackClip)">
-  <rect width="1100" height="110" fill="#f8f9fa"/>
-  <rect x="0" y="0" width="170" height="110" fill="#1a73e8" opacity="0.05">
+  <rect width="1100" height="110" fill="#202124"/>
+  <rect x="0" y="0" width="170" height="110" fill="#8ab4f8" opacity="0.05">
     <animate attributeName="x" values="-190;1100" dur="9s" repeatCount="indefinite"/>
   </rect>
-  <text x="32" y="38" class="mono" font-size="14" letter-spacing="3" fill="#1a73e8">TOOLKIT / DAILY DRIVERS</text>
-  <g class="mono" font-size="14" fill="#202124">
-    <rect x="32" y="56" width="84" height="34" rx="17" fill="#ffffff" stroke="#dadce0"/>
-    <text x="74" y="78" text-anchor="middle" fill="#1a73e8">Python</text>
-    <rect x="128" y="56" width="57" height="34" rx="17" fill="#ffffff" stroke="#dadce0"/>
-    <text x="156" y="78" text-anchor="middle" fill="#1a73e8">C++</text>
-    <rect x="197" y="56" width="120" height="34" rx="17" fill="#ffffff" stroke="#dadce0"/>
-    <text x="257" y="78" text-anchor="middle" fill="#1a73e8">TypeScript</text>
-    <rect x="329" y="56" width="75" height="34" rx="17" fill="#ffffff" stroke="#dadce0"/>
-    <text x="366" y="78" text-anchor="middle" fill="#1a73e8">ROS 2</text>
-    <rect x="416" y="56" width="66" height="34" rx="17" fill="#ffffff" stroke="#dadce0"/>
-    <text x="449" y="78" text-anchor="middle" fill="#1a73e8">Nav2</text>
-    <rect x="494" y="56" width="93" height="34" rx="17" fill="#ffffff" stroke="#dadce0"/>
-    <text x="540" y="78" text-anchor="middle" fill="#1a73e8">PyTorch</text>
-    <rect x="599" y="56" width="84" height="34" rx="17" fill="#ffffff" stroke="#dadce0"/>
-    <text x="641" y="78" text-anchor="middle" fill="#1a73e8">OpenCV</text>
-    <rect x="695" y="56" width="102" height="34" rx="17" fill="#ffffff" stroke="#dadce0"/>
-    <text x="746" y="78" text-anchor="middle" fill="#1a73e8">Three.js</text>
-    <rect x="809" y="56" width="57" height="34" rx="17" fill="#ffffff" stroke="#dadce0"/>
-    <text x="838" y="78" text-anchor="middle" fill="#1a73e8">Git</text>
-    <rect x="878" y="56" width="75" height="34" rx="17" fill="#ffffff" stroke="#dadce0"/>
-    <text x="916" y="78" text-anchor="middle" fill="#1a73e8">Linux</text>
+  <text x="32" y="38" class="mono" font-size="14" letter-spacing="3" fill="#8ab4f8">TOOLKIT / DAILY DRIVERS</text>
+  <g class="mono" font-size="14" fill="#e8eaed">
+    <rect x="32" y="56" width="84" height="34" rx="17" fill="#292a2d" stroke="#3c4043"/>
+    <text x="74" y="78" text-anchor="middle" fill="#8ab4f8">Python</text>
+    <rect x="128" y="56" width="57" height="34" rx="17" fill="#292a2d" stroke="#3c4043"/>
+    <text x="156" y="78" text-anchor="middle" fill="#8ab4f8">C++</text>
+    <rect x="197" y="56" width="120" height="34" rx="17" fill="#292a2d" stroke="#3c4043"/>
+    <text x="257" y="78" text-anchor="middle" fill="#8ab4f8">TypeScript</text>
+    <rect x="329" y="56" width="75" height="34" rx="17" fill="#292a2d" stroke="#3c4043"/>
+    <text x="366" y="78" text-anchor="middle" fill="#8ab4f8">ROS 2</text>
+    <rect x="416" y="56" width="66" height="34" rx="17" fill="#292a2d" stroke="#3c4043"/>
+    <text x="449" y="78" text-anchor="middle" fill="#8ab4f8">Nav2</text>
+    <rect x="494" y="56" width="93" height="34" rx="17" fill="#292a2d" stroke="#3c4043"/>
+    <text x="540" y="78" text-anchor="middle" fill="#8ab4f8">PyTorch</text>
+    <rect x="599" y="56" width="84" height="34" rx="17" fill="#292a2d" stroke="#3c4043"/>
+    <text x="641" y="78" text-anchor="middle" fill="#8ab4f8">OpenCV</text>
+    <rect x="695" y="56" width="102" height="34" rx="17" fill="#292a2d" stroke="#3c4043"/>
+    <text x="746" y="78" text-anchor="middle" fill="#8ab4f8">Three.js</text>
+    <rect x="809" y="56" width="57" height="34" rx="17" fill="#292a2d" stroke="#3c4043"/>
+    <text x="838" y="78" text-anchor="middle" fill="#8ab4f8">Git</text>
+    <rect x="878" y="56" width="75" height="34" rx="17" fill="#292a2d" stroke="#3c4043"/>
+    <text x="916" y="78" text-anchor="middle" fill="#8ab4f8">Linux</text>
   </g>
 </g>
 </svg>

@@ -4,11 +4,11 @@
 
 <br/>
 
-<a href="mailto:hussain04habib@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/hussain-habib/"><img src="https://img.shields.io/badge/LinkedIn-Profile-1a73e8?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://hussain04.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Website-202124?style=flat-square&logo=googlechrome&logoColor=f8f9fa" alt="Portfolio"/></a>
-<a href="https://hussain04.vercel.app/hussain-habib-cv.pdf"><img src="https://img.shields.io/badge/CV-PDF-1a73e8?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="CV"/></a>
-<a href="https://github.com/Hussain004"><img src="https://img.shields.io/badge/GitHub-Hussain004-202124?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:hussain04habib@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-f28b82?style=flat-square&logo=gmail&logoColor=202124" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/hussain-habib/"><img src="https://img.shields.io/badge/LinkedIn-Profile-8ab4f8?style=flat-square&logo=linkedin&logoColor=202124" alt="LinkedIn"/></a>
+<a href="https://hussain04.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Website-5f6368?style=flat-square&logo=googlechrome&logoColor=e8eaed" alt="Portfolio"/></a>
+<a href="https://hussain04.vercel.app/hussain-habib-cv.pdf"><img src="https://img.shields.io/badge/CV-PDF-8ab4f8?style=flat-square&logo=adobeacrobatreader&logoColor=202124" alt="CV"/></a>
+<a href="https://github.com/Hussain004"><img src="https://img.shields.io/badge/GitHub-Hussain004-5f6368?style=flat-square&logo=github&logoColor=e8eaed" alt="GitHub"/></a>
 
 <br/><br/>
 
@@ -42,10 +42,10 @@ I work on perception that survives contact with the real world. Robots that sear
 
 | Project | What it does | Stars |
 | :-- | :-- | :-- |
-| [BAGEL](https://github.com/Hussain004/BAGEL) | Browser native viewer for ROS 1 and ROS 2 bags, PX4 logs, point clouds, and Gaussian splats. No install, no upload. | [![stars](https://img.shields.io/github/stars/Hussain004/BAGEL?style=flat-square&label=stars&color=1a73e8)](https://github.com/Hussain004/BAGEL) |
-| [SAMOSA](https://github.com/Hussain004/SAMOSA) | Step auditor for matrix algebra, stochastics, and algebra. Checks LaTeX derivations exactly over finite fields. | [![stars](https://img.shields.io/github/stars/Hussain004/SAMOSA?style=flat-square&label=stars&color=1a73e8)](https://github.com/Hussain004/SAMOSA) |
-| [Forma](https://github.com/Hussain004/Forma) | Browser native ONNX and TFLite model visualizer with graph editing, quantization, and benchmarks. | [![stars](https://img.shields.io/github/stars/Hussain004/Forma?style=flat-square&label=stars&color=1a73e8)](https://github.com/Hussain004/Forma) |
-| [lift-and-coast](https://github.com/Hussain004/lift-and-coast) | Browser based F1 styled strategy game. | [![stars](https://img.shields.io/github/stars/Hussain004/lift-and-coast?style=flat-square&label=stars&color=1a73e8)](https://github.com/Hussain004/lift-and-coast) |
+| [BAGEL](https://github.com/Hussain004/BAGEL) | Browser native viewer for ROS 1 and ROS 2 bags, PX4 logs, point clouds, and Gaussian splats. No install, no upload. | [![stars](https://img.shields.io/github/stars/Hussain004/BAGEL?style=flat-square&label=stars&color=8ab4f8)](https://github.com/Hussain004/BAGEL) |
+| [SAMOSA](https://github.com/Hussain004/SAMOSA) | Step auditor for matrix algebra, stochastics, and algebra. Checks LaTeX derivations exactly over finite fields. | [![stars](https://img.shields.io/github/stars/Hussain004/SAMOSA?style=flat-square&label=stars&color=8ab4f8)](https://github.com/Hussain004/SAMOSA) |
+| [Forma](https://github.com/Hussain004/Forma) | Browser native ONNX and TFLite model visualizer with graph editing, quantization, and benchmarks. | [![stars](https://img.shields.io/github/stars/Hussain004/Forma?style=flat-square&label=stars&color=8ab4f8)](https://github.com/Hussain004/Forma) |
+| [lift-and-coast](https://github.com/Hussain004/lift-and-coast) | Browser based F1 styled strategy game. | [![stars](https://img.shields.io/github/stars/Hussain004/lift-and-coast?style=flat-square&label=stars&color=8ab4f8)](https://github.com/Hussain004/lift-and-coast) |
 
 ## How I work
 
